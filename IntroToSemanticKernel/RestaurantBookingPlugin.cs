@@ -1,3 +1,4 @@
+using System.ComponentModel;
 using Microsoft.SemanticKernel;
 
 namespace IntroToSemanticKernel;
@@ -24,7 +25,14 @@ public class RestaurantBookingPlugin
     }
     
     [KernelFunction("book_restaurant")]
-    public string BookRestaurant(string restaurantName, DateTime reservationDateTimeUtc)
+    [Description("""
+                 Used to book a restaurant for a specific date/time.
+                 """)]
+    public string BookRestaurant(
+        [Description("")]
+        string restaurantName, 
+        
+        DateTime reservationDateTimeUtc)
     {
         var booking = new RestaurantBooking
         {
