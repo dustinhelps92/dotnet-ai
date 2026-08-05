@@ -24,7 +24,7 @@ Whether you're calling .NET methods with natural language, asking questions over
 1. **Clone the repo:**
 
    ```bash
-   git clone https://github.com/AvironSoftware/dotnet-ai-examples.git
+   git clone https://github.com/dustinhelps92/dotnet-ai.git
    cd dotnet-ai-examples
    ```
 
